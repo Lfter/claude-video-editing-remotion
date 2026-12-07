@@ -1,0 +1,13 @@
+node_modules/
+.local/
+dist/
+delivery/*.mp4
+output/
+.playwright-cli/
+.env*
+.DS_Store
+*.log
+
+# Locally supplied media
+/public/local-soundtrack.m4a
+*.mp4
